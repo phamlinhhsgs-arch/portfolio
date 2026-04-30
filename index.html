@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pham Thi Ngoc Linh — Strategic Copywriter & Content Strategist</title>
+<meta name="description" content="Portfolio of Pham Thi Ngoc Linh — Strategic Copywriter for B2C e-commerce brands across EU and global English markets. Conversion copy, AI-first workflows, storytelling that sells." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg-0:#0a0a0b;
+  --bg-1:#0f0f11;
+  --bg-2:#15151a;
+  --bg-3:#1c1c22;
+  --line:rgba(255,255,255,0.08);
+  --line-2:rgba(255,255,255,0.14);
+  --text:#f4f4f5;
+  --text-2:#b4b4bb;
+  --text-3:#75757e;
+  --accent:#ff7a3d;
+  --accent-2:#ffb487;
+  --accent-soft:rgba(255,122,61,0.12);
+  --radius:14px;
+  --max:1180px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+  background:var(--bg-0);
+  color:var(--text);
+  line-height:1.6;
+  font-weight:400;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:
+    radial-gradient(800px 500px at 85% -10%, rgba(255,122,61,0.10), transparent 60%),
+    radial-gradient(700px 400px at -10% 30%, rgba(255,122,61,0.06), transparent 60%);
+  pointer-events:none;
+  z-index:0;
+}
+
+main, nav, footer{position:relative;z-index:1}
+
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+
+/* ---------- NAV ---------- */
+nav{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:saturate(140%) blur(14px);
+  -webkit-backdrop-filter:saturate(140%) blur(14px);
+  background:rgba(10,10,11,0.6);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{
+  max-width:var(--max);margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:18px 28px;
+}
+.logo{
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:700;font-size:18px;letter-spacing:0.5px;
+  display:flex;align-items:center;gap:10px;
+}
+.logo-dot{
+  width:9px;height:9px;border-radius:50%;
+  background:var(--accent);
+  box-shadow:0 0 14px var(--accent);
+}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{
+  font-size:14px;color:var(--text-2);
+  transition:color .25s ease;
+}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{
+  background:var(--accent);color:#1a0a04;
+  padding:10px 18px;border-radius:999px;
+  font-weight:600;font-size:13px;
+  transition:transform .25s, box-shadow .25s;
+}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(255,122,61,0.35)}
+.menu-toggle{display:none;background:none;border:none;color:var(--text);cursor:pointer}
+
+/* ---------- LAYOUT ---------- */
+section{padding:120px 28px;max-width:var(--max);margin:0 auto;position:relative}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:12px;letter-spacing:2.5px;text-transform:uppercase;
+  color:var(--accent);font-weight:600;margin-bottom:18px;
+}
+.eyebrow::before{
+  content:"";width:24px;height:1px;background:var(--accent);
+}
+h1, h2, h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-0.02em;line-height:1.1;font-weight:700}
+h2{font-size:clamp(32px, 4.5vw, 52px);margin-bottom:20px}
+.section-sub{color:var(--text-2);max-width:620px;font-size:16px;margin-bottom:60px}
+
+/* ---------- HERO ---------- */
+.hero{
+  display:grid;grid-template-columns:1.15fr 1fr;
+  gap:80px;align-items:center;
+  min-height:calc(100vh - 70px);
+  padding-top:60px;padding-bottom:60px;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:10px;
+  background:var(--accent-soft);border:1px solid rgba(255,122,61,0.25);
+  padding:8px 16px;border-radius:999px;
+  font-size:13px;color:var(--accent-2);font-weight:500;
+  margin-bottom:28px;
+}
+.hero-tag .pulse{
+  width:7px;height:7px;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 0 var(--accent);
+  animation:pulse 2s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(255,122,61,0.6)}
+  70%{box-shadow:0 0 0 10px rgba(255,122,61,0)}
+  100%{box-shadow:0 0 0 0 rgba(255,122,61,0)}
+}
+.hero h1{
+  font-size:clamp(44px, 6.5vw, 84px);
+  margin-bottom:24px;
+}
+.hero h1 .accent{
+  background:linear-gradient(135deg, var(--accent), var(--accent-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{
+  font-size:18px;color:var(--text-2);max-width:520px;margin-bottom:36px;
+}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:48px}
+.btn{
+  padding:14px 26px;border-radius:999px;font-weight:600;font-size:14px;
+  display:inline-flex;align-items:center;gap:8px;
+  transition:transform .25s, box-shadow .25s, background .25s;
+  cursor:pointer;border:none;
+}
+.btn-primary{background:var(--accent);color:#1a0a04}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(255,122,61,0.3)}
+.btn-ghost{background:transparent;color:var(--text);border:1px solid var(--line-2)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+.hero-meta{display:flex;gap:36px;flex-wrap:wrap}
+.hero-meta .item{display:flex;flex-direction:column;gap:4px}
+.hero-meta .item span:first-child{font-size:12px;color:var(--text-3);letter-spacing:1.5px;text-transform:uppercase}
+.hero-meta .item span:last-child{font-size:14px;color:var(--text);font-weight:500}
+
+/* Photo placeholder */
+.hero-photo{
+  position:relative;
+  aspect-ratio:4/5;
+  max-width:420px;justify-self:end;width:100%;
+}
+.photo-frame{
+  position:relative;
+  width:100%;height:100%;
+  border-radius:200px 200px 30px 30px;
+  background:
+    linear-gradient(135deg, rgba(255,122,61,0.08), rgba(255,255,255,0.02)),
+    var(--bg-2);
+  border:1.5px solid var(--line-2);
+  display:flex;align-items:center;justify-content:center;
+  overflow:hidden;
+  transition:border-color .35s;
+}
+.photo-frame:hover{border-color:var(--accent)}
+.photo-frame::before{
+  content:"";position:absolute;
+  inset:-1px;
+  background:conic-gradient(from 0deg, transparent, var(--accent), transparent 60%);
+  opacity:0.4;
+  border-radius:inherit;
+  -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;
+  mask-composite:exclude;
+  padding:1px;
+  pointer-events:none;
+  animation:rotate 8s linear infinite;
+}
+@keyframes rotate{to{transform:rotate(360deg)}}
+.photo-placeholder{
+  text-align:center;color:var(--text-3);
+  display:flex;flex-direction:column;align-items:center;gap:14px;
+  padding:30px;
+}
+.photo-placeholder svg{width:42px;height:42px;opacity:0.4}
+.photo-placeholder p{font-size:13px;line-height:1.5}
+.photo-placeholder code{
+  font-size:11px;background:var(--bg-3);padding:3px 8px;border-radius:6px;
+  color:var(--accent-2);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+.photo-frame img{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;border-radius:inherit;
+}
+
+.hero-photo::after{
+  content:"";position:absolute;
+  bottom:-20px;left:-20px;
+  width:90px;height:90px;
+  background-image:radial-gradient(var(--accent) 1.5px, transparent 1.5px);
+  background-size:14px 14px;
+  opacity:0.5;
+  border-radius:8px;
+  z-index:-1;
+}
+
+/* ---------- STATS ---------- */
+.stats{
+  padding:80px 28px;
+  max-width:var(--max);margin:0 auto;
+  display:grid;grid-template-columns:repeat(4, 1fr);gap:1px;
+  background:var(--line);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+}
+.stat{
+  background:var(--bg-1);padding:36px 28px;
+  display:flex;flex-direction:column;gap:6px;
+  transition:background .3s;
+}
+.stat:hover{background:var(--bg-2)}
+.stat .num{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:42px;font-weight:700;
+  background:linear-gradient(135deg,#fff,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.stat .label{font-size:13px;color:var(--text-2);line-height:1.4}
+.stat .sub{font-size:11px;color:var(--text-3);margin-top:6px}
+
+/* ---------- ABOUT ---------- */
+.about-grid{
+  display:grid;grid-template-columns:1fr 1.4fr;gap:80px;align-items:start;
+}
+.about-grid p{font-size:17px;color:var(--text-2);margin-bottom:18px;line-height:1.75}
+.about-grid p strong{color:var(--text)}
+.about-grid p em{color:var(--accent-2);font-style:normal;font-weight:500}
+
+/* ---------- TIMELINE ---------- */
+.timeline{position:relative;padding-left:40px}
+.timeline::before{
+  content:"";position:absolute;
+  left:8px;top:8px;bottom:8px;
+  width:1px;background:var(--line-2);
+}
+.tl-item{position:relative;padding-bottom:50px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;
+  left:-40px;top:8px;
+  width:17px;height:17px;border-radius:50%;
+  background:var(--bg-0);border:2px solid var(--accent);
+}
+.tl-item.current::before{
+  background:var(--accent);
+  box-shadow:0 0 0 4px rgba(255,122,61,0.2);
+}
+.tl-period{
+  font-size:12px;letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--accent);font-weight:600;margin-bottom:8px;
+}
+.tl-role{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:22px;font-weight:600;margin-bottom:6px;
+}
+.tl-company{
+  font-size:14px;color:var(--text-2);margin-bottom:12px;
+}
+.tl-summary{
+  font-size:15px;color:var(--text-2);font-style:italic;
+  padding-left:14px;border-left:2px solid var(--accent);
+  margin-bottom:18px;line-height:1.65;
+}
+.tl-list{list-style:none;display:flex;flex-direction:column;gap:8px}
+.tl-list li{
+  font-size:14px;color:var(--text-2);padding-left:20px;position:relative;line-height:1.65;
+}
+.tl-list li::before{
+  content:"";position:absolute;left:0;top:10px;
+  width:6px;height:1px;background:var(--accent);
+}
+
+/* ---------- CASE STUDY ---------- */
+.case{
+  background:linear-gradient(180deg,var(--bg-1),var(--bg-2));
+  border:1px solid var(--line);
+  border-radius:20px;
+  overflow:hidden;
+}
+.case-head{
+  padding:40px 44px;display:flex;justify-content:space-between;align-items:flex-start;gap:30px;
+  border-bottom:1px solid var(--line);
+  flex-wrap:wrap;
+}
+.case-title{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:32px;font-weight:700;margin-bottom:8px;
+}
+.case-meta{
+  display:flex;gap:24px;flex-wrap:wrap;
+  font-size:13px;color:var(--text-3);
+}
+.case-meta span strong{color:var(--text);font-weight:500}
+.case-link{
+  color:var(--accent);font-size:14px;font-weight:500;
+  display:inline-flex;align-items:center;gap:6px;
+  transition:gap .25s;
+}
+.case-link:hover{gap:10px}
+.case-body{padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.case-section h4{
+  font-size:14px;letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--accent);margin-bottom:16px;font-weight:600;
+}
+.case-section p{font-size:14.5px;color:var(--text-2);line-height:1.7}
+.case-section ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.case-section li{
+  font-size:14px;color:var(--text-2);padding-left:20px;position:relative;line-height:1.65;
+}
+.case-section li::before{
+  content:"→";position:absolute;left:0;top:0;color:var(--accent);font-weight:600;
+}
+
+.kpi-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:1px;background:var(--line);
+  border-top:1px solid var(--line);
+}
+.kpi{
+  background:var(--bg-1);padding:30px 24px;
+  display:flex;flex-direction:column;gap:8px;
+}
+.kpi .kpi-label{font-size:11px;color:var(--text-3);letter-spacing:1px;text-transform:uppercase}
+.kpi .kpi-val{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:24px;font-weight:700;color:var(--text);
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+}
+.kpi .kpi-val .from{color:var(--text-3);font-size:16px}
+.kpi .kpi-val .arrow{color:var(--accent);font-size:13px}
+.kpi .kpi-val .to{color:var(--accent-2)}
+.kpi-note{font-size:12px;color:var(--text-3)}
+
+.case-foot{
+  padding:36px 44px;
+  background:var(--bg-2);
+  border-top:1px solid var(--line);
+}
+.case-foot h4{
+  font-size:14px;letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--accent);margin-bottom:14px;font-weight:600;
+}
+.case-foot p{font-size:15px;color:var(--text-2);line-height:1.75}
+.case-foot p strong{color:var(--text);font-weight:500}
+
+/* ---------- WHAT I DO / SKILLS ---------- */
+.skills-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+}
+.skill-card{
+  background:var(--bg-1);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:32px 28px;
+  transition:transform .3s, border-color .3s, background .3s;
+}
+.skill-card:hover{
+  transform:translateY(-4px);
+  border-color:var(--accent);
+  background:var(--bg-2);
+}
+.skill-icon{
+  width:44px;height:44px;border-radius:10px;
+  background:var(--accent-soft);
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:20px;color:var(--accent);
+}
+.skill-icon svg{width:22px;height:22px}
+.skill-card h3{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:18px;font-weight:600;margin-bottom:14px;
+}
+.skill-card ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.skill-card li{
+  font-size:13.5px;color:var(--text-2);
+  padding-left:18px;position:relative;line-height:1.55;
+}
+.skill-card li::before{
+  content:"";position:absolute;left:0;top:8px;
+  width:6px;height:6px;border-radius:50%;
+  background:var(--accent);opacity:0.7;
+}
+
+.tools-row{
+  margin-top:32px;
+  display:flex;gap:14px;flex-wrap:wrap;
+  padding:24px;
+  background:var(--bg-1);border:1px solid var(--line);
+  border-radius:var(--radius);
+}
+.tools-label{
+  font-size:11px;letter-spacing:2px;text-transform:uppercase;
+  color:var(--text-3);font-weight:600;align-self:center;margin-right:8px;
+}
+.tool-chip{
+  display:inline-flex;align-items:center;
+  padding:8px 14px;background:var(--bg-2);
+  border:1px solid var(--line);border-radius:999px;
+  font-size:13px;color:var(--text-2);font-weight:500;
+  transition:all .25s;
+}
+.tool-chip:hover{border-color:var(--accent);color:var(--accent-2)}
+
+/* ---------- LANGUAGES ---------- */
+.lang-row{
+  margin-top:18px;
+  display:flex;gap:14px;flex-wrap:wrap;
+}
+.lang-chip{
+  display:flex;align-items:center;gap:10px;
+  padding:10px 16px;background:var(--bg-1);
+  border:1px solid var(--line);border-radius:999px;
+}
+.lang-chip strong{font-weight:600;font-size:14px}
+.lang-chip span{color:var(--text-3);font-size:12px}
+
+/* ---------- CONTACT ---------- */
+.contact-wrap{
+  background:linear-gradient(135deg, var(--bg-1), var(--bg-2));
+  border:1px solid var(--line);
+  border-radius:24px;
+  padding:70px 50px;text-align:center;
+  position:relative;overflow:hidden;
+}
+.contact-wrap::before{
+  content:"";position:absolute;
+  top:-50%;left:50%;transform:translateX(-50%);
+  width:600px;height:600px;
+  background:radial-gradient(circle, var(--accent-soft), transparent 70%);
+  pointer-events:none;
+}
+.contact-wrap > *{position:relative}
+.contact-wrap h2{font-size:clamp(36px,5vw,56px);margin-bottom:18px}
+.contact-wrap .lead{
+  color:var(--text-2);font-size:17px;max-width:560px;margin:0 auto 36px;
+}
+.contact-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+  max-width:760px;margin:0 auto;
+}
+.contact-item{
+  display:flex;flex-direction:column;align-items:center;gap:10px;
+  background:rgba(255,255,255,0.03);
+  border:1px solid var(--line);
+  border-radius:14px;padding:24px 18px;
+  transition:all .3s;
+}
+.contact-item:hover{
+  border-color:var(--accent);
+  background:rgba(255,122,61,0.05);
+  transform:translateY(-3px);
+}
+.contact-item .ico{
+  width:38px;height:38px;border-radius:10px;
+  background:var(--accent-soft);color:var(--accent);
+  display:flex;align-items:center;justify-content:center;
+}
+.contact-item .ico svg{width:18px;height:18px}
+.contact-item .label{font-size:12px;color:var(--text-3);letter-spacing:1px;text-transform:uppercase}
+.contact-item .val{font-size:14px;color:var(--text);font-weight:500;word-break:break-word}
+
+/* ---------- FOOTER ---------- */
+footer{
+  border-top:1px solid var(--line);
+  padding:32px 28px;margin-top:60px;
+  text-align:center;
+  color:var(--text-3);font-size:13px;
+}
+footer .heart{color:var(--accent)}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px){
+  section{padding:80px 24px}
+  .hero{grid-template-columns:1fr;gap:60px;min-height:auto;padding-top:40px}
+  .hero-photo{justify-self:start;max-width:340px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr;gap:40px}
+  .case-body{grid-template-columns:1fr;gap:36px;padding:32px}
+  .case-head{padding:32px}
+  .case-foot{padding:28px 32px}
+  .kpi-grid{grid-template-columns:repeat(2,1fr)}
+  .skills-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .contact-wrap{padding:50px 26px}
+  .nav-links{display:none}
+  .nav-links.open{
+    display:flex;flex-direction:column;
+    position:absolute;top:100%;left:0;right:0;
+    background:rgba(10,10,11,0.96);backdrop-filter:blur(14px);
+    padding:20px 28px;gap:18px;border-bottom:1px solid var(--line);
+  }
+  .menu-toggle{display:block}
+}
+@media (max-width: 560px){
+  .stats{grid-template-columns:1fr}
+  .stat{padding:28px 24px}
+  .kpi-grid{grid-template-columns:1fr}
+  .case-meta{gap:14px}
+  .timeline{padding-left:30px}
+  .tl-item::before{left:-30px}
+}
+
+/* ---------- REVEAL ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease, transform .8s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#top" class="logo"><span class="logo-dot"></span>Ngọc Linh</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#case-study">Case Study</a>
+      <a href="#what-i-do">What I Do</a>
+      <a href="#contact" class="nav-cta">Let's talk</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-tag">
+      <span class="pulse"></span>Open to new opportunities · Ready to ship fast
+    </div>
+    <h1>I write copy that <span class="accent">sells.</span><br/>(Without sounding like it.)</h1>
+    <p class="lead">Hi, I'm <strong style="color:var(--text);font-weight:600">Phạm Thị Ngọc Linh</strong> — a Strategic Copywriter building content systems for B2C e-commerce brands across the EU and global English markets. Conversion outcomes, not word counts.</p>
+    <div class="hero-ctas">
+      <a href="#case-study" class="btn btn-primary">
+        Read the case study
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#contact" class="btn btn-ghost">Let's talk</a>
+    </div>
+    <div class="hero-meta">
+      <div class="item"><span>Based in</span><span>Hanoi, Vietnam</span></div>
+      <div class="item"><span>Experience</span><span>3+ years</span></div>
+      <div class="item"><span>Languages</span><span>EN · FR · DE · VI</span></div>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="photo-frame">
+      <img src="linh.jpg" alt="Phạm Thị Ngọc Linh — Strategic Copywriter" />
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats reveal">
+  <div class="stat">
+    <div class="num">7.5×</div>
+    <div class="label">Organic traffic growth</div>
+    <div class="sub">Cadeau Plus · 5 months</div>
+  </div>
+  <div class="stat">
+    <div class="num">Top 3</div>
+    <div class="label">2M-volume keyword</div>
+    <div class="sub">BITU · in 1 month (3 ahead of plan)</div>
+  </div>
+  <div class="stat">
+    <div class="num">2×</div>
+    <div class="label">Web traffic in 19 days</div>
+    <div class="sub">K Global · content + media</div>
+  </div>
+  <div class="stat">
+    <div class="num">63%</div>
+    <div class="label">Profit margin on SEO revenue</div>
+    <div class="sub">Cadeau Plus · €183.7K profit</div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="reveal">
+  <div class="eyebrow">About</div>
+  <div class="about-grid">
+    <h2>I treat every product page like a tiny piece of fiction.</h2>
+    <div>
+      <p>There's a person on the other side. A problem they're trying to solve. A feeling they want when they hit <em>"buy."</em></p>
+      <p>For three years I've built end-to-end content systems for B2C e-commerce brands across EU and English-speaking markets — owning everything from <strong>brand voice</strong> and <strong>product copy</strong> to <strong>ad scripts</strong>, <strong>blogs</strong>, <strong>guest posts</strong>, and the <strong>AI workflows</strong> that scale them.</p>
+      <p>I think in conversion outcomes, not word counts. I lean on AI as a smart assistant, not autopilot. And I love briefs where storytelling actually matters — <em>gifting, personalization, family, parenting.</em></p>
+      <p>IELTS 7.5 (Writing 7.5, Reading 8.5). Comfortable writing for English-speaking Western audiences. Ready to plug into a stealth-mode founding team and ship fast.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WORK / EXPERIENCE -->
+<section id="work" class="reveal">
+  <div class="eyebrow">Experience at a glance</div>
+  <h2>Three years. Three brands. One playbook that works.</h2>
+  <p class="section-sub">From content writing to leading end-to-end editorial and conversion strategy — building scalable systems that ship fast and learn faster.</p>
+
+  <div class="timeline">
+    <div class="tl-item current">
+      <div class="tl-period">Feb 2023 — Present</div>
+      <div class="tl-role">Content Lead & SEO Strategist</div>
+      <div class="tl-company">TIMIND.co</div>
+      <div class="tl-summary">Lead content for English/French/German DTC e-commerce brands. Own brand voice, scale AI-assisted writing, and translate ad data into copy that converts.</div>
+      <ul class="tl-list">
+        <li>Own brand voice and content strategy across multilingual DTC stores</li>
+        <li>Design reusable AI prompt systems so writers can scale on-brand copy across page types</li>
+        <li>Write and iterate ad scripts, landing pages, and on-site copy informed by live performance data</li>
+        <li>Lead content audits, internal linking systems, and conversion-focused page redesigns</li>
+        <li>Train and manage content teams on tone, structure, and conversion logic</li>
+      </ul>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-period">Oct 2022 — Feb 2023</div>
+      <div class="tl-role">Content Marketing Specialist</div>
+      <div class="tl-company">BITU · B2C Sports</div>
+      <div class="tl-summary">Owned editorial calendar across web, satellite sites, FB, IG. Pushed a 2M-volume keyword to top 3 in 1 month — 3 months ahead of plan.</div>
+      <ul class="tl-list">
+        <li>Owned end-to-end editorial calendar across web + social</li>
+        <li>Wrote and optimized SEO content for the main site and PBN system</li>
+        <li>Ran keyword research and content briefs across high-volume sports verticals</li>
+        <li>Managed Facebook & Instagram editorial pipeline</li>
+      </ul>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-period">Sep 2021 — Oct 2022</div>
+      <div class="tl-role">Content Writer · Sub-Lead</div>
+      <div class="tl-company">K Global</div>
+      <div class="tl-summary">Built monthly/weekly content plans for a 6-person team. 2× web traffic in 19 days through targeted content + media partnerships.</div>
+      <ul class="tl-list">
+        <li>Planned and shipped monthly + weekly content for a 6-person team</li>
+        <li>Wrote on-page and off-page copy across web, blog, and social</li>
+        <li>Coordinated with media partners (newspapers, magazines) for amplification</li>
+        <li>Managed Instagram and TikTok editorial channels</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDY -->
+<section id="case-study" class="reveal">
+  <div class="eyebrow">Featured case study</div>
+  <h2>Cadeau Plus — personalized gift brand <em style="color:var(--accent);font-style:normal">in France</em>.</h2>
+  <p class="section-sub">A 5-month engagement leading content strategy and copy for a French DTC personalization brand. The full playbook: storytelling-driven copy + AI workflows + conversion data.</p>
+
+  <div class="case">
+    <div class="case-head">
+      <div>
+        <div class="case-title">Cadeau Plus</div>
+        <div class="case-meta">
+          <span><strong>Niche</strong> · Personalized gifting</span>
+          <span><strong>Market</strong> · French DTC e-commerce</span>
+          <span><strong>Timeline</strong> · Aug → Dec 2025</span>
+          <span><strong>Role</strong> · Lead Content Strategist & Copywriter</span>
+        </div>
+      </div>
+      <a href="https://cadeauplus.com/" target="_blank" rel="noopener" class="case-link">
+        Visit live site
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </a>
+    </div>
+
+    <div class="case-body">
+      <div class="case-section">
+        <h4>Context</h4>
+        <p>An e-commerce personalization brand targeting the EU market in one of the most contested categories in French DTC: birthday and recipient-based gifting. Seasonal demand spikes, large incumbents, and a few seconds of shopper attention to win.</p>
+        <h4 style="margin-top:24px">Objective</h4>
+        <p>Increase organic traffic and conversion potential for birthday-related searches — across both blogs and commercial pages — without inflating ad spend.</p>
+      </div>
+      <div class="case-section">
+        <h4>Strategy</h4>
+        <ul>
+          <li>Segment keywords by age + recipient + occasion — each landing page solves <em>one</em> specific gifting moment</li>
+          <li>Build emotional storytelling angles per segment — the gifter's intent and the relationship, not the product specs</li>
+          <li>Internal linking that pushes search traffic toward conversion-ready collection and product pages</li>
+          <li>Stand up an AI-assisted content engine to scale on-brand copy without voice drift</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="case-body" style="border-top:1px solid var(--line);padding-top:36px">
+      <div class="case-section">
+        <h4>Execution</h4>
+        <ul>
+          <li>Shipped 100% of on-site content — products, collections, blogs, guest posts — owning brand voice end-to-end</li>
+          <li>Designed reusable AI prompt systems for writers to produce on-brand copy at scale across every page type</li>
+          <li>Reviewed every page; jumped in directly when the prompt couldn't carry emotional weight</li>
+          <li>Optimized for ranking AND CTR: alt text, schema, review signals, product-selection rules</li>
+          <li>Wrote ad-campaign copy from each product's USPs — ready for Google Shopping and paid social</li>
+          <li>Planned and produced backlink content (guest posts + social) to build topical authority</li>
+        </ul>
+      </div>
+      <div class="case-section">
+        <h4>Continuous loop</h4>
+        <p>Ran ongoing content audits on ranking, traffic, and conversion data — plus competitor and Google updates — adjusting fast to win SERP features (Top-0 snippets) and improve Google Shopping visibility.</p>
+        <p style="margin-top:18px">Time on page and CTR improved across optimized collection + product pages. The content engine kept compounding even after launch.</p>
+      </div>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-label">Organic traffic</div>
+        <div class="kpi-val">
+          <span class="from">2,775</span>
+          <span class="arrow">→</span>
+          <span class="to">20,892</span>
+        </div>
+        <div class="kpi-note">+652% — beat stretch target of 18,545</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Avg. ranking</div>
+        <div class="kpi-val">
+          <span class="from">26.2</span>
+          <span class="arrow">→</span>
+          <span class="to">7.4</span>
+        </div>
+        <div class="kpi-note">Both page types into the top-10 club</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Authority score</div>
+        <div class="kpi-val">
+          <span class="from">35</span>
+          <span class="arrow">→</span>
+          <span class="to">41</span>
+        </div>
+        <div class="kpi-note">Follow links 56% → 94%</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">SEO revenue</div>
+        <div class="kpi-val">
+          <span class="to">€293K</span>
+        </div>
+        <div class="kpi-note">€183.7K profit · 63% margin</div>
+      </div>
+    </div>
+
+    <div class="case-foot">
+      <h4>What transfers to your brand</h4>
+      <p>The same playbook works for any B2C e-commerce brand selling <strong>emotionally-loaded products</strong> in a competitive Western market: segment audiences by intent and moment, build storytelling angles per segment, scale AI-assisted copy without losing voice, and iterate on live performance data. <em style="color:var(--accent-2);font-style:normal">Swap the language, swap the category, and the engine still works.</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT I DO -->
+<section id="what-i-do" class="reveal">
+  <div class="eyebrow">What I do</div>
+  <h2>Copywriting · conversion · AI-first systems.</h2>
+  <p class="section-sub">A blend of strategic thinking, hands-on writing, and process design — proven across multilingual e-commerce environments where every word has to earn its keep.</p>
+
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+      </div>
+      <h3>Copy & Content</h3>
+      <ul>
+        <li>Brand voice & tone of voice systems</li>
+        <li>Product, collection & landing pages</li>
+        <li>Blog, video & ad scripts</li>
+        <li>Social posts, guest posts, creative briefs</li>
+        <li>Long-form storytelling for B2C brands</li>
+      </ul>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 12l4-4 4 4 6-6"/></svg>
+      </div>
+      <h3>Conversion-focused execution</h3>
+      <ul>
+        <li>USP framing & positioning</li>
+        <li>Hook & CTA testing</li>
+        <li>Message–market fit research</li>
+        <li>Copy iteration on live ad/on-site data</li>
+        <li>Funnel-stage copy alignment</li>
+      </ul>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.36.16.66.42.88.74"/></svg>
+      </div>
+      <h3>AI-first workflow</h3>
+      <ul>
+        <li>Reusable prompt systems for product / collection / blog</li>
+        <li>Voice consistency across AI-assisted output</li>
+        <li>Quality control loops & human-in-the-loop editing</li>
+        <li>Scale on-brand copy without losing tone</li>
+        <li>Tooling: ChatGPT, Claude, Gemini</li>
+      </ul>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      </div>
+      <h3>SEO & visibility</h3>
+      <ul>
+        <li>Keyword clustering & search-intent mapping</li>
+        <li>On-page optimization & schema markup</li>
+        <li>Internal linking architecture</li>
+        <li>Top-0 snippet & SERP feature optimization</li>
+        <li>Google Shopping copy</li>
+      </ul>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <h3>Cross-functional</h3>
+      <ul>
+        <li>Tight loops with Growth, Ads, Product</li>
+        <li>Briefing Design and Dev with conversion logic</li>
+        <li>Translating performance feedback into re-briefs</li>
+        <li>Ego-free iteration based on data</li>
+        <li>Stakeholder communication & async clarity</li>
+      </ul>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+      </div>
+      <h3>Storytelling I love</h3>
+      <ul>
+        <li>Gifting & personalization</li>
+        <li>Family, parenting & childhood moments</li>
+        <li>Emotionally-loaded purchase decisions</li>
+        <li>Brand voices that feel like a person, not a brief</li>
+        <li>Western audiences (US/UK/EU)</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="tools-row">
+    <span class="tools-label">Tools</span>
+    <span class="tool-chip">Shopify</span>
+    <span class="tool-chip">WordPress</span>
+    <span class="tool-chip">Ahrefs</span>
+    <span class="tool-chip">GSC</span>
+    <span class="tool-chip">GA4</span>
+    <span class="tool-chip">ChatGPT</span>
+    <span class="tool-chip">Claude</span>
+    <span class="tool-chip">Gemini</span>
+    <span class="tool-chip">Canva</span>
+    <span class="tool-chip">Photoshop</span>
+    <span class="tool-chip">Amazon</span>
+    <span class="tool-chip">TikTok</span>
+    <span class="tool-chip">Meta</span>
+  </div>
+
+  <div class="lang-row">
+    <div class="lang-chip"><strong>English</strong><span>IELTS 7.5 · Writing 7.5</span></div>
+    <div class="lang-chip"><strong>French</strong><span>SEO content</span></div>
+    <div class="lang-chip"><strong>German</strong><span>SEO content</span></div>
+    <div class="lang-chip"><strong>Vietnamese</strong><span>Native</span></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal">
+  <div class="contact-wrap">
+    <div class="eyebrow">Get in touch</div>
+    <h2>Let's build something worth keeping.</h2>
+    <p class="lead">Open to projects with brands that want copy with a heartbeat — gifting, personalization, family, parenting, or any niche where storytelling earns the click. Usually reply within a day.</p>
+    <div class="contact-grid">
+      <a href="mailto:phamlinhhsgs@gmail.com" class="contact-item">
+        <div class="ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+        </div>
+        <div class="label">Email</div>
+        <div class="val">phamlinhhsgs@gmail.com</div>
+      </a>
+      <a href="tel:+84345140637" class="contact-item">
+        <div class="ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div class="label">Phone</div>
+        <div class="val">+84 345 140 637</div>
+      </a>
+      <a href="https://www.linkedin.com/in/ph%E1%BA%A1m-ng%E1%BB%8Dc-linh-2466151a0/?skipRedirect=true" target="_blank" rel="noopener" class="contact-item">
+        <div class="ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </div>
+        <div class="label">LinkedIn</div>
+        <div class="val">Phạm Ngọc Linh</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Phạm Thị Ngọc Linh · Strategic Copywriter <span class="heart">●</span> Hanoi, Vietnam
+</footer>
+
+<script>
+const toggle = document.getElementById('menuToggle');
+const links = document.getElementById('navLinks');
+toggle?.addEventListener('click', () => links.classList.toggle('open'));
+links?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      io.unobserve(e.target);
+    }
+  });
+}, {threshold: 0.12, rootMargin: '0px 0px -60px 0px'});
+
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
